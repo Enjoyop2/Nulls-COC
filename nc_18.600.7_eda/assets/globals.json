@@ -1,0 +1,93 @@
+{
+	"Globals": {
+		"BattlePassTypesIntroductionDate": 1738454400,
+		"AllianceNoticeRequestCooldownInSeconds": 3,
+		"DemoteWarningTimeOffsetSeconds": 600,
+		"GiftPackExtension": "",
+		"PerformanceTrackerPercent": 0,
+		"MaxAllianceNoticeResults": 10,
+		"LegendLeagueDisableTimestamp": 0,
+		"DuelBonusPercentLose": 100,
+		"DuelBonusPercentWin": 100,
+		"ClanProgressEventContributorClanLimit": 100,
+		"DuelBonusMaxDiamondCostPercent": 10,
+		"AllianceNoticeExtraAllowedReservations": 0,
+		"CurrentSeasonEndTimestamp": 0,
+		"AllianceReservationTimeInSeconds": 60,
+		"HvAttackStartOfDayOffset": 8,
+		"EventCurrencyRewardCutoffSeconds": 600,
+		"DuelBonusPercentDraw": 100,
+		"ClanRankingTopMembersLimit": 30,
+		"DuelBonusLimitWinsPerDay": 3,
+		"DuelLootLimitCooldownInMinutes": 1440,
+		"AllianceNoticeExpireTimeInMinutes": 1440,
+		"AllowDistrictFriendlyChallengesDuringRaids": false,
+		"AllianceNoticePublishingCostInGold": 10000,
+		"AllianceNoticeUnpublishCooldownInSeconds": 30
+	},
+	"MinVersion": {
+		"PlatformMinimumVersions": [],
+		"BaseVersion": "18.600",
+		"GlobalMinimumVersion": 0
+	},
+	"KillSwitches": {
+		"AirWardenRetargetingDelay": 800,
+		"WardenGroupRefreshInterval": 1800,
+		"EnableFullscreenBoombox": true,
+		"MinRangeForAvoidingWallsInAttackPositionSelection": 1500,
+		"RemoveInvalidBlockingObstacles": true,
+		"EnableArmyLoadouts": true,
+		"SiegeUnloadMaxTime": 1750,
+		"EnableWarSignupChatEntry": true,
+		"EnableSceneryEnterAnimations": true,
+		"EnableHardModeForChallenge": true,
+		"EnableRewardBoxOpening": true,
+		"AbortAttackAtRangeMultiplier": 150,
+		"AlternateAgeGatePath": true,
+		"DynamicFeatureFlags": [
+			{ "FeatureFlagName": "AgeGateResurface", "FeatureFlagOn": false },
+			{ "FeatureFlagName": "CapitalTreasurySink", "FeatureFlagOn": true },
+			{ "FeatureFlagName": "WallRingUpgradeWithoutBuilder", "FeatureFlagOn": true },
+			{ "FeatureFlagName": "HeroProgressionRewardNodeDeadFix", "FeatureFlagOn": true },
+			{ "FeatureFlagName": "ReviveOnHeroIcon", "FeatureFlagOn": true }
+		],
+		"EnableHardModeForWar": true,
+		"SkipRetargetingIfOldTargetIsValid": true,
+		"EnableOneGemSelfDonate": true,
+		"AutoRespawnHeroesSeconds": 0,
+		"DestroyProjectilesOnStageComplete": true
+	},
+	"Village2": {
+		"StrengthRangeForScore": [
+			{ "Percentage": 0, "Milestone": 0 },
+			{ "Percentage": 100, "Milestone": 4200 }
+		],
+		"ScoreChangeForLosing": [
+			{ "Percentage": 0, "Milestone": 0 },
+			{ "Percentage": 30, "Milestone": 400 },
+			{ "Percentage": 55, "Milestone": 800 },
+			{ "Percentage": 70, "Milestone": 1200 },
+			{ "Percentage": 85, "Milestone": 1600 },
+			{ "Percentage": 95, "Milestone": 2000 },
+			{ "Percentage": 100, "Milestone": 2400 }
+		],
+		"BuilderHallTrophies": [50, 300, 800, 1250, 1750, 2150, 2500, 2750, 3200, 4200]
+	},
+	"RegionalRules": {
+		"ParentalConsent": [],
+		"AgeRestrictions": [],
+		"GlobalAskAgeTutorial": false,
+		"GlobalAgeRestriction": 8
+	},
+	"Village1": {
+		"LegendLeagueTrophyChange": [
+			{ "Min": 0, "DPPerTrophy": 10 },
+			{ "Min": 5, "DPPerTrophy": 9 },
+			{ "Min": 16, "DPPerTrophy": 3 },
+			{ "Min": 40, "DPPerTrophy": 0 }
+		],
+		"LegendLeagueDailyAttacks": [
+			{ "Trophies": 1, "Count": 8 }
+		]
+	}
+}

@@ -1,0 +1,54 @@
+version=2
+
+[root]
+ uuid='4a5270be-8aa9-de4a-0311-ae6950a2c117'
+
+ [[root.comps]]
+  _t='Canvas'
+  code_class='SeasonPassTasksSchema'
+
+  [root.comps.size]
+   x=800
+   y=600
+
+  [root.comps.pivot]
+
+  [root.comps.aspect_ratio_limit]
+
+  [root.comps.padding_horizontal]
+
+  [root.comps.padding_vertical]
+
+  [root.comps.properties]
+   scroll_area='ScrollArea'
+   element_spacing=30
+
+ [[root.children]]
+  name='ScrollArea'
+  uuid='d4275da8-38f8-0aa5-6fb7-effe980a673e'
+
+  [[root.children.comps]]
+   _t='ScrollArea'
+   horizontal=true
+   pan=true
+   use_cullable=true
+   alignment=3
+   pan_damp=0.5
+   pinch_damp=0.8
+
+   [root.children.comps.size]
+
+  [[root.children.comps]]
+   _t='Alignment'
+
+   [root.children.comps.x]
+    mode=3
+    anchor_max=1
+    offset_min=10
+    offset_max=-10
+
+   [root.children.comps.y]
+    mode=3
+    anchor_max=1
+    offset_min=177
+    offset_max=-20

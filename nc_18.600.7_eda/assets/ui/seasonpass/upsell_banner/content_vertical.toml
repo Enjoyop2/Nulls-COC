@@ -1,0 +1,483 @@
+version=2
+
+[root]
+ uuid='aa07d315-eb33-8577-f4b9-83a0ee235677'
+
+ [[root.comps]]
+  _t='Canvas'
+  code_class='SeasonPassUpsellBannerContentSchema'
+  resize_method=2
+
+  [root.comps.size]
+   x=420
+   y=800
+
+  [root.comps.pivot]
+
+  [root.comps.aspect_ratio_limit]
+
+  [root.comps.padding_horizontal]
+
+  [root.comps.padding_vertical]
+
+  [root.comps.properties]
+   skin_display='inactive_display/skin_display'
+   skin_display_shield='inactive_display/skin_display/info/gp_logos'
+   active_display='active_display'
+   inactive_display='inactive_display'
+   purchase_button='inactive_display/buy_button'
+   info_button='inactive_display/info_button'
+
+ [[root.comps]]
+  _t='TimelineManager'
+
+  [[root.comps.timelines]]
+   name='collapse'
+   asset='ui/seasonpass/upsell_banner/content_vertical_collapse | ea16ff43-e938-2dd4-2961-5772ef5c4984'
+
+ [[root.children]]
+  name='active_display'
+  uuid='0e6aff68-0ddf-9f40-c1e6-0aa0355aef80'
+
+  [[root.children.comps]]
+   _t='Canvas'
+   control_transform=true
+
+   [root.children.comps.size]
+
+   [root.children.comps.pivot]
+
+   [root.children.comps.aspect_ratio_limit]
+
+   [root.children.comps.padding_horizontal]
+
+   [root.children.comps.padding_vertical]
+
+  [[root.children.comps]]
+   _t='Alignment'
+
+   [root.children.comps.x]
+    mode=3
+    anchor_max=1
+
+   [root.children.comps.y]
+    mode=3
+    anchor_max=1
+
+  [[root.children.children]]
+   name='shield'
+   uuid='e45fe5ea-b39f-115c-868f-ed1002afb513'
+
+   [[root.children.children.comps]]
+    _t='MovieClip'
+    resource_mc=' | 49e9c85e-8eff-43e4-8648-3cd339aa5cf1'
+    control_transform=true
+
+    [root.children.children.comps.transform]
+
+     [root.children.children.comps.transform.translate]
+      x=162.22499
+      y=250.18445
+
+     [root.children.children.comps.transform.scale]
+      x=2
+      y=2
+
+   [[root.children.children.comps]]
+    _t='Alignment'
+
+    [root.children.children.comps.x]
+     mode=1
+     anchor_min=0.5
+     anchor_max=0.5
+     offset_max=156.65001
+     pivot=0.5
+
+    [root.children.children.comps.y]
+     mode=1
+     anchor_min=0.5
+     anchor_max=0.5
+     offset_min=-97
+     offset_max=158.1389
+     pivot=0.5
+
+  [[root.children.children]]
+   name='active_text'
+   uuid='e3313ab9-3b35-80d1-1e0a-bc2990ac0702'
+
+   [[root.children.children.comps]]
+    _t='TextField'
+    control_size=true
+    style='ui/prototyping/default_text_style | 33212408-feb6-3ead-beea-fce837fedd1d'
+    text='Gold Pass Active'
+    control_transform=true
+
+    [root.children.children.comps.size]
+     x=173
+     y=38
+
+    [root.children.children.comps.color_transform]
+
+     [root.children.children.comps.color_transform.additive]
+      r=41
+      g=17
+      b=90
+
+    [root.children.children.comps.properties]
+     font_size=18
+     font='Supercell-Magic'
+     text_color=-16530177
+     outline=true
+     h_align=2
+     v_align=1
+     multi_line=true
+     outline_color=-16777216
+
+   [[root.children.children.comps]]
+    _t='Alignment'
+
+    [root.children.children.comps.x]
+     mode=3
+     anchor_max=1
+     pivot=0.5
+
+    [root.children.children.comps.y]
+     mode=2
+     anchor_min=0.5
+     anchor_max=0.5
+     offset_min=43
+     offset_max=38
+     pivot=0.5
+
+  [[root.children.children]]
+   name='benefits_button'
+   uuid='01df9348-3b2f-4780-2ed5-7070b28282cf'
+
+   [[root.children.children.comps]]
+    _t='Button'
+    resource_mc=' | 49e9c85e-3e0c-4fe9-9e23-b01cd74615c1'
+    use_content_size=true
+    control_transform=true
+
+    [root.children.children.comps.size]
+     x=122
+     y=60
+
+    [root.children.children.comps.pivot]
+
+    [root.children.children.comps.transform]
+
+     [root.children.children.comps.transform.translate]
+      x=86.66379
+      y=483.7674
+
+     [root.children.children.comps.transform.scale]
+      x=1
+      y=1
+
+   [[root.children.children.comps]]
+    _t='Constraint'
+
+    [[root.children.children.comps.rules]]
+     _t='EdgeAlignment'
+     edge=3
+     anchor=1
+     offset=-56
+     pivot=1
+
+    [[root.children.children.comps.rules]]
+     _t='EdgeAlignment'
+     anchor=0.5
+     pivot=0.5
+
+   [[root.children.children.children]]
+    name='_clip'
+    uuid='4b6964bc-33d0-8386-08ef-47f6b36f26f1'
+
+    [[root.children.children.children.comps]]
+     _t='MovieClip'
+
+    [[root.children.children.children.children]]
+     name='text'
+     uuid='3613479b-0b0a-0f88-b479-ed956e2f6449'
+
+     [[root.children.children.children.children.comps]]
+      _t='TextField'
+      text='See all benefits'
+
+      [root.children.children.children.children.comps.size]
+
+ [[root.children]]
+  name='inactive_display'
+  uuid='6e756a06-aebd-cf10-a35c-0e25bb863b4a'
+
+  [[root.children.comps]]
+   _t='Canvas'
+
+   [root.children.comps.size]
+
+   [root.children.comps.pivot]
+
+   [root.children.comps.aspect_ratio_limit]
+
+   [root.children.comps.padding_horizontal]
+
+   [root.children.comps.padding_vertical]
+
+  [[root.children.comps]]
+   _t='Alignment'
+
+   [root.children.comps.x]
+    mode=3
+    anchor_max=1
+
+   [root.children.comps.y]
+    mode=3
+    anchor_max=1
+
+  [[root.children.children]]
+   name='skin_display'
+   uuid='e5a326ee-2694-d361-f03e-2ab9e788324e'
+
+   [[root.children.children.comps]]
+    _t='Canvas'
+
+    [root.children.children.comps.size]
+
+    [root.children.children.comps.pivot]
+
+    [root.children.children.comps.aspect_ratio_limit]
+
+    [root.children.children.comps.padding_horizontal]
+
+    [root.children.children.comps.padding_vertical]
+
+   [[root.children.children.comps]]
+    _t='Alignment'
+
+    [root.children.children.comps.x]
+     mode=3
+     anchor_max=1
+
+    [root.children.children.comps.y]
+     mode=3
+     anchor_max=1
+
+   [[root.children.children.children]]
+    name='info'
+    uuid='69ffb526-cdff-86bb-f070-23db0a3c8550'
+
+    [[root.children.children.children.comps]]
+     _t='MovieClip'
+     resource_mc=' | 49e9c85e-d862-41ed-a6d0-874a4e4b5ed5'
+     control_transform=true
+
+     [root.children.children.children.comps.transform]
+
+      [root.children.children.children.comps.transform.translate]
+       x=211
+       y=122.8789
+
+      [root.children.children.children.comps.transform.scale]
+       x=1
+       y=1
+
+    [[root.children.children.children.children]]
+     name='text_unlock'
+     uuid='d337c0a5-0198-d81f-0c29-a984f06f8faf'
+
+     [[root.children.children.children.children.comps]]
+      _t='TextField'
+      text='Unlock'
+
+      [root.children.children.children.children.comps.size]
+
+    [[root.children.children.children.children]]
+     name='text_rewards'
+     uuid='011ef623-0221-81cc-0bbc-b8422aaca53c'
+
+     [[root.children.children.children.children.comps]]
+      _t='TextField'
+      text='Exclusive Skin and other rewards.'
+
+      [root.children.children.children.children.comps.size]
+
+    [[root.children.children.children.children]]
+     name='text_value'
+     uuid='3b98f8b6-5236-880f-20ca-4b6d3269c952'
+
+     [[root.children.children.children.children.comps]]
+      _t='TextField'
+      text='20x Value!'
+
+      [root.children.children.children.children.comps.size]
+
+    [[root.children.children.children.children]]
+     name='gp_logos'
+     uuid='0bd45b0c-7fcf-025a-c26b-5c7781cfd092'
+
+     [[root.children.children.children.children.comps]]
+      _t='MovieClip'
+
+   [[root.children.children.children]]
+    name='skin'
+    uuid='de62ca36-c338-057f-238f-afcd2f618ba3'
+
+    [[root.children.children.children.comps]]
+     _t='MovieClip'
+     resource_mc=' | 49e9c85e-0f74-4b0c-9e34-42f444b8e5b1'
+
+     [root.children.children.children.comps.transform]
+
+      [root.children.children.children.comps.transform.translate]
+       x=-2
+       y=182
+
+      [root.children.children.children.comps.transform.scale]
+       x=0.85
+       y=0.85
+
+    [[root.children.children.children.comps]]
+     _t='Alignment'
+
+     [root.children.children.children.comps.x]
+      mode=2
+      anchor_min=0.5
+      anchor_max=0.5
+      offset_max=254
+      pivot=0.5
+
+     [root.children.children.children.comps.y]
+      mode=2
+      anchor_min=0.5
+      anchor_max=0.5
+      offset_max=318
+      pivot=0.5
+
+  [[root.children.children]]
+   name='info_button'
+   uuid='87735f41-38df-d567-8ea2-36691257df7f'
+
+   [[root.children.children.comps]]
+    _t='Button'
+    resource_mc=' | 49e9c85e-036b-4e0e-a08a-37df3284c598'
+    use_content_size=true
+    resize_method=1
+    control_transform=true
+
+    [root.children.children.comps.size]
+
+    [root.children.children.comps.pivot]
+
+   [[root.children.children.comps]]
+    _t='Constraint'
+
+    [[root.children.children.comps.rules]]
+     _t='EdgeAlignment'
+     edge=3
+     anchor=1
+     offset=-12
+     pivot=1
+
+    [[root.children.children.comps.rules]]
+     _t='EdgeAlignment'
+     anchor=0.25
+     offset=-8
+     pivot=0.5
+
+  [[root.children.children]]
+   name='benefits_text'
+   uuid='61ba9e4f-ecc7-9a19-93c0-c1177f6bcfd5'
+
+   [[root.children.children.comps]]
+    _t='TextField'
+    style='ui/prototyping/default_text_style | 33212408-feb6-3ead-beea-fce837fedd1d'
+    use_content_size=true
+    text='See all Gold Pass benefits'
+    control_transform=true
+
+    [root.children.children.comps.size]
+
+    [root.children.children.comps.color_transform]
+
+     [root.children.children.comps.color_transform.additive]
+      r=41
+      g=17
+      b=90
+
+    [root.children.children.comps.properties]
+     font_size=12
+     font='Supercell-Magic'
+     text_color=-1
+     outline=false
+     h_align=0
+     v_align=1
+     multi_line=true
+     outline_color=-16777216
+
+   [[root.children.children.comps]]
+    _t='Alignment'
+
+    [root.children.children.comps.x]
+     mode=3
+     anchor_min=0.23
+     anchor_max=1
+     offset_min=17
+     offset_max=-17
+     pivot=1
+
+    [root.children.children.comps.y]
+     mode=2
+     anchor_min=1
+     anchor_max=1
+     offset_min=-10
+     offset_max=37
+     pivot=1
+
+  [[root.children.children]]
+   name='buy_button'
+   uuid='0081fbbc-8264-d921-a5ab-a28bf12f40af'
+   base='ui/seasonpass/purchase_screen/seasonpass_purchase_button | 1a94981f-ecf3-a00f-6cc9-52843a8e39ca'
+
+   [[root.children.children.comps]]
+    _t='Canvas'
+    use_content_size=true
+    resize_method=2
+
+    [root.children.children.comps.size]
+
+    [root.children.children.comps.pivot]
+
+    [root.children.children.comps.aspect_ratio_limit]
+
+    [root.children.children.comps.padding_horizontal]
+
+    [root.children.children.comps.padding_vertical]
+
+    [root.children.children.comps.properties]
+     button_path='button'
+
+   [[root.children.children.comps]]
+    _t='Constraint'
+
+    [[root.children.children.comps.rules]]
+     _t='EdgeAlignment'
+     offset=19
+
+    [[root.children.children.comps.rules]]
+     _t='EdgeAlignment'
+     edge=1
+     anchor=1
+     offset=-45
+     pivot=1
+
+    [[root.children.children.comps.rules]]
+     _t='EdgeAlignment'
+     edge=3
+     anchor=1
+     offset=-60
+     pivot=1
+
+    [[root.children.children.comps.rules]]
+     _t='AspectRatio'
+     match_mode=1

@@ -1,0 +1,68 @@
+version=2
+
+[root]
+ uuid='399f6732-e8be-822d-1e16-059a18314c13'
+
+ [[root.comps]]
+  _t='Canvas'
+
+  [root.comps.size]
+   x=1400
+   y=220
+
+  [root.comps.pivot]
+
+  [root.comps.aspect_ratio_limit]
+
+  [root.comps.padding_horizontal]
+
+  [root.comps.padding_vertical]
+
+ [[root.children]]
+  name='info'
+  uuid='69ffb526-cdff-86bb-f070-23db0a3c8550'
+
+  [[root.children.comps]]
+   _t='MovieClip'
+   resource_mc=' | 49e9c85e-d862-41ed-a6d0-874a4e4b5ed5'
+   control_transform=true
+
+   [root.children.comps.transform]
+
+    [root.children.comps.transform.translate]
+     x=325.57632
+     y=109.456314
+
+    [root.children.comps.transform.scale]
+     x=1
+     y=1
+
+  [[root.children.children]]
+   name='text_unlock'
+   uuid='d337c0a5-0198-d81f-0c29-a984f06f8faf'
+
+   [[root.children.children.comps]]
+    _t='TextField'
+    text='Unlock'
+
+    [root.children.children.comps.size]
+
+  [[root.children.children]]
+   name='text_rewards'
+   uuid='011ef623-0221-81cc-0bbc-b8422aaca53c'
+
+   [[root.children.children.comps]]
+    _t='TextField'
+    text='Exclusive Skin and other rewards.'
+
+    [root.children.children.comps.size]
+
+  [[root.children.children]]
+   name='text_value'
+   uuid='3b98f8b6-5236-880f-20ca-4b6d3269c952'
+
+   [[root.children.children.comps]]
+    _t='TextField'
+    text='20x Value!'
+
+    [root.children.children.comps.size]

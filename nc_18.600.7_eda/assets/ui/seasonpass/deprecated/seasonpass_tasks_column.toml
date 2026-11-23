@@ -1,0 +1,43 @@
+version=2
+
+[root]
+ uuid='8c445b58-c780-1c96-d04b-66afa826fbfc'
+
+ [[root.comps]]
+  _t='Canvas'
+  code_class='SeasonPassTasksColumnSchema'
+
+  [root.comps.size]
+
+  [root.comps.pivot]
+
+  [root.comps.aspect_ratio_limit]
+
+  [root.comps.padding_horizontal]
+
+  [root.comps.padding_vertical]
+
+  [root.comps.properties]
+   layout_canvas=''
+
+ [[root.comps]]
+  _t='Alignment'
+
+  [root.comps.x]
+   mode=2
+
+  [root.comps.y]
+   mode=3
+   anchor_max=1
+
+ [[root.comps]]
+  _t='StackPanel'
+  direction=2
+  child_spacing=5
+  fill_type=1
+  children_alignment=1
+  wrap_direction=2
+
+ [[root.comps]]
+  _t='LayoutSettings'
+  fit_content_width=true

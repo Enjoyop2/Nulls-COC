@@ -1,0 +1,169 @@
+version=2
+
+[root]
+ uuid='dbd5339b-a575-d268-8d08-df4971b42ca6'
+
+ [[root.comps]]
+  _t='Canvas'
+  control_transform=true
+
+  [root.comps.size]
+
+  [root.comps.pivot]
+
+  [root.comps.aspect_ratio_limit]
+
+  [root.comps.padding_horizontal]
+
+  [root.comps.padding_vertical]
+
+ [[root.comps]]
+  _t='Stage'
+  HasSafeAreaLeft=true
+  HasSafeAreaRight=true
+
+ [[root.children]]
+  name='bg'
+  uuid='8103f64e-1c00-9c9e-f127-01f139e4357a'
+
+  [[root.children.comps]]
+   _t='MovieClip'
+   resource_mc='ui/sc/goldpass_ui/gp_task_border | 49e9c85e-b5be-4d7e-ac24-fdcbc9e7e7a9'
+   control_transform=true
+
+  [[root.children.comps]]
+   _t='Alignment'
+
+   [root.children.comps.x]
+    mode=3
+    anchor_max=1
+
+   [root.children.comps.y]
+    mode=2
+    anchor_min=1
+    anchor_max=1
+    offset_max=160
+    pivot=1
+
+ [[root.children]]
+  name='titlesafe'
+  uuid='46da57da-3981-d892-794f-79809950715f'
+
+  [[root.children.comps]]
+   _t='Canvas'
+   control_transform=true
+
+   [root.children.comps.size]
+
+   [root.children.comps.pivot]
+
+   [root.children.comps.aspect_ratio_limit]
+
+   [root.children.comps.padding_horizontal]
+
+   [root.children.comps.padding_vertical]
+
+  [[root.children.comps]]
+   _t='Stage'
+
+  [[root.children.children]]
+   name='content'
+   uuid='8141f263-e555-98f0-4d45-1317900a483d'
+
+   [[root.children.children.comps]]
+    _t='Canvas'
+
+    [root.children.children.comps.size]
+
+    [root.children.children.comps.pivot]
+
+    [root.children.children.comps.aspect_ratio_limit]
+
+    [root.children.children.comps.padding_horizontal]
+
+    [root.children.children.comps.padding_vertical]
+
+   [[root.children.children.comps]]
+    _t='Alignment'
+
+    [root.children.children.comps.x]
+     mode=3
+     anchor_max=1
+
+    [root.children.children.comps.y]
+     mode=2
+     anchor_min=1
+     anchor_max=1
+     offset_max=160
+     pivot=1
+
+   [[root.children.children.children]]
+    name='task_info'
+    uuid='16c69d32-7f0c-14a5-cabc-9974b232dbf4'
+
+    [[root.children.children.children.comps]]
+     _t='MovieClip'
+     resource_mc='ui/sc/goldpass_ui/gp_task_info | 49e9c85e-634e-4769-84a2-5aaffb979941'
+     control_transform=true
+
+    [[root.children.children.children.comps]]
+     _t='Alignment'
+
+     [root.children.children.children.comps.x]
+      mode=1
+      offset_min=10
+
+     [root.children.children.children.comps.y]
+      mode=1
+      offset_min=5
+
+    [[root.children.children.children.children]]
+     name='info_button'
+     uuid='6499b978-2026-8b0a-0b85-ae207c60bc06'
+
+     [[root.children.children.children.children.comps]]
+      _t='Button'
+      resize_method=1
+
+      [root.children.children.children.children.comps.size]
+
+      [root.children.children.children.children.comps.pivot]
+
+    [[root.children.children.children.children]]
+     name='text'
+     uuid='b90409c7-4629-5918-29ca-e8557239cbd3'
+
+     [[root.children.children.children.children.comps]]
+      _t='TextField'
+
+      [root.children.children.children.children.comps.size]
+
+   [[root.children.children.children]]
+    name='task_area'
+    uuid='08c70b94-71b8-d992-188a-5bf922180b6f'
+
+    [[root.children.children.children.comps]]
+     _t='Canvas'
+     control_transform=true
+
+     [root.children.children.children.comps.size]
+
+     [root.children.children.children.comps.pivot]
+
+     [root.children.children.children.comps.aspect_ratio_limit]
+
+     [root.children.children.children.comps.padding_horizontal]
+
+     [root.children.children.children.comps.padding_vertical]
+
+    [[root.children.children.children.comps]]
+     _t='Alignment'
+
+     [root.children.children.children.comps.x]
+      mode=3
+      anchor_max=1
+
+     [root.children.children.children.comps.y]
+      mode=3
+      anchor_max=1
+      offset_min=50
