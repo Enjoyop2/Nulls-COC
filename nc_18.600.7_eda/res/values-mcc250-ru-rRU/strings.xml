@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ntc_loading_too_long">"Загрузка…
+Похоже, это занимает больше времени, чем обычно.
+Вероятно, это вызвано ограничениями РКН. Пожалуйста, включите VPN."</string>
+</resources>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest android:compileSdkVersion="34" android:compileSdkVersionCodename="14" package="nullsclash.night.rel" platformBuildVersionCode="34" platformBuildVersionName="14" xmlns:android="http://schemas.android.com/apk/res/android">
+	<uses-feature android:glEsVersion="0x20000" android:required="true" />
+	<uses-feature android:name="android.hardware.screen.landscape" android:required="true" />
+	<uses-feature android:name="android.hardware.touchscreen.multitouch" android:required="true" />
+	<supports-screens android:smallScreens="false" android:normalScreens="true" android:largeScreens="true" android:xlargeScreens="true" />
+
+	<uses-permission android:name="android.permission.INTERNET" />
+	<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+	<uses-permission android:name="android.permission.VIBRATE" />
+	<uses-permission android:name="android.permission.WAKE_LOCK" />
+	<uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+	<uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+	<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+	<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+	<uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+
+	<application android:label="@string/app_name" android:icon="@mipmap/ic_launcher" android:manageSpaceActivity="xyz.daniillnull.settings.NTManageSpaceActivity" android:backupAgent="com.supercell.titan.PreferencesBackupAgent" android:allowBackup="true" android:supportsRtl="true" android:extractNativeLibs="true" android:fullBackupContent="@xml/backup_rules" android:usesCleartextTraffic="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory">
+		<activity android:theme="@android:style/Theme.NoTitleBar.Fullscreen" android:name="com.supercell.clashofclans.GameApp" android:exported="true" android:launchMode="singleTask" android:screenOrientation="sensorLandscape" android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize" android:windowSoftInputMode="adjustNothing|stateUnchanged">
+			<intent-filter>
+				<action android:name="android.intent.action.MAIN" />
+				<category android:name="android.intent.category.LAUNCHER" />
+			</intent-filter>
+			<intent-filter>
+				<action android:name="android.intent.action.VIEW" />
+				<category android:name="android.intent.category.DEFAULT" />
+				<category android:name="android.intent.category.BROWSABLE" />
+				<data android:scheme="nullsclash" />
+			</intent-filter>
+			<intent-filter android:autoVerify="true">
+				<action android:name="android.intent.action.VIEW" />
+				<category android:name="android.intent.category.DEFAULT" />
+				<category android:name="android.intent.category.BROWSABLE" />
+				<data android:scheme="http" />
+				<data android:scheme="https" />
+				<data android:host="clash.link.nulls.gg" />
+			</intent-filter>
+			<meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+		</activity>
+		<meta-data android:name="io.sentry.auto-init" android:value="false" />
+		<meta-data android:name="io.sentry.dsn" android:value="https://9c34422792a848588390466fac66c382@sentry.dnull.xyz/3" />
+		<meta-data android:name="io.sentry.environment" android:value="production" />
+		<meta-data android:name="io.sentry.session-tracking.enable" android:value="true" />
+		<meta-data android:name="io.sentry.anr.timeoutinterval-millis" android:value="10000" />
+		<meta-data android:name="io.sentry.proguard-uuid" android:value="7de07120-f507-4d3f-85e7-fb92ff396948" />
+		<service android:name="org.OpenUDID.OpenUDIDService" android:exported="true">
+			<intent-filter>
+				<action android:name="org.OpenUDID.GETUDID" />
+			</intent-filter>
+		</service>
+		<activity android:theme="@style/Theme.Settings" android:name="xyz.daniillnull.settings.NTManageSpaceActivity" android:exported="true" android:process=":manageSpace" />
+		<activity android:theme="@style/Theme.Settings" android:name="xyz.daniillnull.settings.NTProxySettingsActivity" android:exported="true" />
+		<provider android:name="io.sentry.android.core.SentryInitProvider" android:exported="false" android:authorities="nullsclash.night.rel.SentryInitProvider" />
+		<provider android:name="io.sentry.android.core.SentryPerformanceProvider" android:exported="false" android:authorities="nullsclash.night.rel.SentryPerformanceProvider" android:initOrder="200" />
+		<provider android:name="androidx.lifecycle.ProcessLifecycleOwnerInitializer" android:exported="false" android:multiprocess="true" android:authorities="nullsclash.night.rel.lifecycle-process" />
+	</application>
+</manifest>

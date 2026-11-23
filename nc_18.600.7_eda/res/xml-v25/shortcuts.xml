@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:icon="@mipmap/ic_launcher"
+        android:enabled="true"
+        android:shortcutId="proxy"
+        android:shortcutShortLabel="@string/shortcut_proxy">
+        <intent
+            android:targetPackage="nullsclash.night.rel"
+            android:action="android.intent.action.MAIN"
+            android:targetClass="xyz.daniillnull.settings.NTProxySettingsActivity" />
+    </shortcut>
+</shortcuts>

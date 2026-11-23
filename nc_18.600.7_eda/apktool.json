@@ -1,0 +1,46 @@
+{
+	"apkFileName": "nc v18.600.7.apk",
+	"PackageInfo": {
+		"forcedPackageId": "127",
+		"renameManifestPackage": null
+	},
+	"doNotCompress": [
+		"resources.arsc",
+		"assets/assets.scdb",
+		"json",
+		"png",
+		"csv",
+		"scindex",
+		"ogg",
+		"mp3",
+		"sc",
+		"sctx",
+		"mp4"
+	],
+	"compressionType": false,
+	"sparseResources": false,
+	"version": "2.4.0-260328",
+	"sharedLibrary": false,
+	"VersionInfo": {
+		"versionName": "18.600.7",
+		"versionCode": "180600007"
+	},
+	"UsesFramework": {
+		"ids": [
+			1
+		],
+		"tag": null
+	},
+	"unknownFiles": {
+		"META-INF/com/android/build/gradle/app-metadata.properties": "8",
+		"META-INF/native-image/io.sentry/sentry/native-image.properties": "8",
+		"META-INF/io/sentry/sentry-android-replay/verification.properties": "8"
+	},
+	"apkFilePath": "nc_18.600.7.apk",
+	"compactEntries": false,
+	"isFrameworkApk": false,
+	"sdkInfo": {
+		"minSdkVersion": "21",
+		"targetSdkVersion": "34"
+	}
+}
