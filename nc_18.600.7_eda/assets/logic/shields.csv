@@ -1,0 +1,2 @@
+Name,TID,InfoTID,TimeH,GuardTimeH,Diamonds,IconSWF,IconExportName,CooldownS,LockedAboveScore,Deprecated,IsLegends
+String,String,String,int,int,int,String,String,int,int,boolean,boolean
